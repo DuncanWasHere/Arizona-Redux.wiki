@@ -1,8 +1,8 @@
 ## Bio:
 
-Evelina is the infant daughter of [[Serwa]] and [[Murray]], living in [[Haven|Hideaway]] in 2281.
+Evelina is the infant daughter of [Serwa](Serwa.md) and [Murray](Murray.md), living in [Hideaway](../../Locations/Nova%20Arizona/Unmarked/Haven.md) in 2281.
 
-She was adopted by [[Job]].
+She was adopted by [Job](Job.md).
 
 ## Quests:
 

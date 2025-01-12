@@ -1,14 +1,14 @@
 ## Bio:
 
-Veteran Autonous is a Veteran [[Legionaries|Legionary]] posted at [[Quartus Statio]] in 2281.
+Veteran Autonous is a Veteran [Legionary](../../Factions/Caesars%20Legion/Legionaries.md) posted at [Quartus Statio](../../Locations/Nova%20Arizona/Quartus%20Statio.md) in 2281.
 
-Having become disillusioned with his role in the Legion, and the greater ideological scope of the faction as a whole, Autonous is considering abandoning his post to swim across [[Lake Mead]].
+Having become disillusioned with his role in the Legion, and the greater ideological scope of the faction as a whole, Autonous is considering abandoning his post to swim across [Lake Mead](../../Locations/New%20Vegas/Lake%20Mead.md).
 
-[[Veteran Phylacus]], his friend stationed at the [[Malpais Legionary Camp]], has employed the player to check up on him.
+[Veteran Phylacus](Veteran%20Phylacus.md), his friend stationed at the [Malpais Legionary Camp](../../Locations/Nova%20Arizona/Malpais%20Legionary%20Camp.md), has employed the player to check up on him.
 
 ## Quests:
 
-- Involved in [[The Little Green Valley]]
+- Involved in [The-Little-Green-Valley](../../Quests/The-Little-Green-Valley.md)
 
 ## Tags:
 

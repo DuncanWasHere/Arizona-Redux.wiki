@@ -1,13 +1,13 @@
 ## Bio:
 
-Jillian is a senior member of the [[Rusty Hooks]] gang, located at the [[Rusty Hooks Camp]] in 2281.
+Jillian is a senior member of the [Rusty Hooks](../../Factions/Nova%20Arizona/Rusty%20Hooks.md) gang, located at the [Rusty Hooks Camp](../../Locations/Nova%20Arizona/Rusty%20Hooks%20Camp.md) in 2281.
 
-Jillian's skills are primarily in tinkering with tech. She holds a grudge against [[Bear]] due to his past involvement with the caravan transporting her as a slave.
+Jillian's skills are primarily in tinkering with tech. She holds a grudge against [Bear](Bear.md) due to his past involvement with the caravan transporting her as a slave.
 
 ## Quests:
 
-- Involved in [[Unchain My Heart]]
-- Involved in [[Count Every Star]]
+- Involved in [Unchain-My-Heart](../../Quests/Unchain-My-Heart.md)
+- Involved in [Count-Every-Star](../../Quests/Count-Every-Star.md)
 
 ## Tags:
 

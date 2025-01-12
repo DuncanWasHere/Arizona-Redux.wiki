@@ -1,12 +1,12 @@
 ## Bio:
 
-The Tired Man is one of [[Ahiga]]'s contacts, located at [[Searchlight Airport]] in 2281.
+The Tired Man is one of [Ahiga](Ahiga.md)'s contacts, located at [Searchlight Airport](../../Locations/New%20Vegas/Searchlight%20Airport.md) in 2281.
 
 He is a Ranger(?)
 
 ## Quests:
 
-- Involved in [[Is You or Is You Ain't]]
+- Involved in [Is-You-or-Is-You-Ain't](../../Quests/Is-You-or-Is-You-Ain't.md)
 
 ## Tags:
 

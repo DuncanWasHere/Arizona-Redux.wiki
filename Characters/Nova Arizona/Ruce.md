@@ -1,12 +1,12 @@
 ## Bio:
 
-Ruce is a resident of [[Haven|Hideaway]] who guards the front gate in 2081.
+Ruce is a resident of [Hideaway](../../Locations/Nova%20Arizona/Unmarked/Haven.md) who guards the front gate in 2081.
 
 Former drug dealer. Works as the main gate guard. Straight-laced, anti-ideological.
 
 ## Quests:
 
-- Involved in [[Hatchet Man]]
+- Involved in [Hatchet-Man](../../Quests/Hatchet-Man.md)
 
 ## Tags:
 

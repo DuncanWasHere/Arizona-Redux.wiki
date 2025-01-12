@@ -1,10 +1,10 @@
 ## Bio:
 
-Sandy Rhodes is a travelling merchant who starts in [[Elephant Hill]] and moves back and forth from Dolan Springs and Chloride. Sells general goods.
+Sandy Rhodes is a travelling merchant who starts in [Elephant Hill](../../Locations/Nova%20Arizona/Elephant%20Hill.md) and moves back and forth from Dolan Springs and Chloride. Sells general goods.
 
 ## Quests:
 
-- Involved in [[Taxman]]
+- Involved in [Taxman](../../Quests/Taxman.md)
 
 ## Tags:
 

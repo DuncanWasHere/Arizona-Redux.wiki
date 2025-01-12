@@ -1,6 +1,6 @@
 ## Bio:
 
-The Malpais Gate Guard is a [[Legionaries|Legionary]] guarding the gate into the [[Malpais Legionary Camp]] in 2281.
+The Malpais Gate Guard is a [Legionary](../../Factions/Caesars%20Legion/Legionaries.md) guarding the gate into the [Malpais Legionary Camp](../../Locations/Nova%20Arizona/Malpais%20Legionary%20Camp.md) in 2281.
 
 He ensures no outsiders carry weapons into the camp.
 

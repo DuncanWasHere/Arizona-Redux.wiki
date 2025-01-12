@@ -1,10 +1,10 @@
 ## Bio:
 
-Dickweed is a [[Deputies|Legion Deputy]] guarding [[The Pond]] in 2281.
+Dickweed is a [Legion Deputy](../../Factions/Caesars%20Legion/Deputies.md) guarding [The Pond](../../Locations/Nova%20Arizona/The%20Pond.md) in 2281.
 
 ## Quests:
 
-- Involved in [[The Payback]]
+- Involved in [The-Payback](../../Quests/The-Payback.md)
 
 ## Tags:
 

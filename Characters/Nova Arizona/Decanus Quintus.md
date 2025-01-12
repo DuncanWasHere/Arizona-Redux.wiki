@@ -1,12 +1,12 @@
 ## Bio:
 
-Decanus Quintus is a [[Legionaries|Legionary]] Decanus in command of a contubernium stationed near [[Dolan Springs]] in 2281.
+Decanus Quintus is a [Legionary](../../Factions/Caesars%20Legion/Legionaries.md) Decanus in command of a contubernium stationed near [Dolan Springs](../../Locations/Nova%20Arizona/Dolan%20Springs.md) in 2281.
 
 ## Quests:
 
-- Involved in [[Subterranean Homesick Blues]]
-- Involved in [[You'se a Viper]]
-- Involved in [[Lay Maiden Lay]]
+- Involved in [Subterranean-Homesick-Blues](../../Quests/Subterranean-Homesick-Blues.md)
+- Involved in [You'se-a-Viper](../../Quests/You'se-a-Viper.md)
+- Involved in [Lay-Maiden-Lay](../../Quests/Lay-Maiden-Lay.md)
 
 ## Tags:
 

@@ -1,6 +1,6 @@
 ## Bio:
 
-Hawk Tail is a [[Legionaries|Legionary]] at [[The Pond]] in 2281. He guards the silver refinery.
+Hawk Tail is a [Legionary](../../Factions/Caesars%20Legion/Legionaries.md) at [The Pond](../../Locations/Nova%20Arizona/The%20Pond.md) in 2281. He guards the silver refinery.
 
 Watches over the precious material production process. Says little.
 

@@ -1,14 +1,14 @@
 ## Bio:
 
-Corella is a slave located at [[The Base Camp]] in 2281.
+Corella is a slave located at [The Base Camp](../../Locations/Nova%20Arizona/The%20Base%20Camp.md) in 2281.
 
-Corella serves as the tent maid of [[Recruit Arceus]]’s contubernium.
+Corella serves as the tent maid of [Recruit Arceus](Recruit%20Arceus.md)’s contubernium.
 
 ## Quests:
 
-- Gives [[Hard Crackers Come Again No More]]
-- Involved in [[Something Stupid]]
-- Involved in [[Keepin' Out of Mischief Now]]
+- Gives [Hard-Crackers-Come-Again-No-More](../../Quests/Hard-Crackers-Come-Again-No-More.md)
+- Involved in [Something-Stupid](../../Quests/Something-Stupid.md)
+- Involved in [Keepin'-Out-of-Mischief-Now](../../Quests/Keepin'-Out-of-Mischief-Now.md)
 
 ## Tags:
 

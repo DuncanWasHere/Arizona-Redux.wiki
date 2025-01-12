@@ -1,12 +1,12 @@
 ## Bio:
 
-Red Rivers is a [[Legionaries|Legionary]] Armicustos working at [[The Base Camp]] in 2281. He can be found in [[The War Room]]. Will sell weapons, ammo, armor, and uniques.
+Red Rivers is a [Legionary](../../Factions/Caesars%20Legion/Legionaries.md) Armicustos working at [The Base Camp](../../Locations/Nova%20Arizona/The%20Base%20Camp.md) in 2281. He can be found in [The War Room](../../Locations/Nova%20Arizona/The%20War%20Room.md). Will sell weapons, ammo, armor, and uniques.
 
 ## Quests:
 
-- Involved in [[Something Stupid]]
-- Involved in [[Is You or Is You Ain't]]
-- Involved in [[Praise the Lord and Pass the Ammunition]]
+- Involved in [Something-Stupid](../../Quests/Something-Stupid.md)
+- Involved in [Is-You-or-Is-You-Ain't](../../Quests/Is-You-or-Is-You-Ain't.md)
+- Involved in [Praise-the-Lord-and-Pass-the-Ammunition](../../Quests/Praise-the-Lord-and-Pass-the-Ammunition.md)
 
 ## Tags:
 
